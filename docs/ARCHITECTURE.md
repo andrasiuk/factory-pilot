@@ -1,5 +1,9 @@
 # Pilot technical specification and local readiness
 
+Historical local rehearsal record. Status and integration limitations below
+apply to that stage; see [current verification status](../README.md#verification)
+and [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2) for live acceptance.
+
 Decision date: 2026-12-10. Architect/Tech Lead session: `/root`.
 Scope: **local rehearsal only**, `PILOT-LOCAL-001`.
 
@@ -28,7 +32,7 @@ nonzero exit demonstrates failure handling, not a feature defect.
 
 ## Local readiness
 
-- Exact local target: `/home/jojo-betzler/projects/AI Software Factory/factory-pilot`.
+- Exact local target: `$PILOT_ROOT`.
 - Task branch: `feature/PILOT-LOCAL-001-branch-slug` after initial scaffold commit.
 - Python 3.14.4 observed; required minimum 3.11.
 - Requirements, scope, technical choices and test criteria are explicit.

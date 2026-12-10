@@ -1,5 +1,9 @@
 # Pilot requirements: task-title branch slug
 
+Historical local rehearsal record. Status and integration limitations below
+apply to that stage; see [current verification status](../README.md#verification)
+and [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2) for live acceptance.
+
 Requirement ID: `PILOT-BR-001`  
 Local tracking ID: `PILOT-LOCAL-001`  
 Prepared: 2026-12-10  
