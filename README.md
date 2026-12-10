@@ -1,17 +1,52 @@
 # factory-pilot
 
-Project scaffold from AI Software Factory. Product and remote setup are pending.
-This scaffold is not a completed application and deliberately fails its check
-until meaningful application tests exist.
+A small Python standard-library demonstration for AI Software Factory's local
+rehearsal. It converts a task title to an ASCII branch-name component. It does
+not create a Git branch or check uniqueness.
 
-## Start
-Read `AGENTS.md` and `docs/PRODUCT_SPECIFICATION.md`. Fill project-specific
-requirements, architecture, test strategy and `.factory/project.json` connection
-links. Create the separate private GitHub repository and matching Linear Project.
+## Usage
 
-Run `python3 scripts/check.py` with Python 3.11+. No dependencies are required by
-the scaffold; select an application stack only after the design is approved.
+Python 3.11+ is required; no installation or external service is needed.
 
-The selected role pack under `.factory/` and `.agents/skills/` is a managed,
-pinned snapshot. See `.factory/manifest.json`; update from the central factory
-installer and do not edit managed prompt files locally.
+```bash
+python3 branch_slug.py "Fix Login Bug"
+# fix-login-bug
+python3 branch_slug.py -- "-Fix Login"
+# fix-login
+```
+
+The module also exports `slugify(title: str) -> str`. It replaces each run outside
+ASCII letters/digits with one hyphen, lowercases ASCII, trims edge hyphens, then
+limits the result to 48 characters and removes a truncation-created trailing
+hyphen. There is no Unicode normalization or transliteration: `Café — API`
+becomes `caf-api`, and `İ TEST` becomes `test`.
+
+Success writes the slug and one newline to stdout with exit code 0. If the title
+contains no ASCII letter/digit, the CLI writes
+`error: title must contain an ASCII letter or digit` to stderr and exits 2;
+`slugify` raises `ValueError` with the message without `error: `. Missing/extra
+arguments produce an argparse usage error and exit 2.
+
+## Verification
+
+```bash
+python3 scripts/check.py
+python3 -m unittest discover -s tests -v
+```
+
+The normal suite covers transformation, Unicode/truncation boundaries, rejection,
+CLI output/error contracts and import safety. Independent QA runs the deliberate
+wrong-expectation scenario separately; it is not included in the normal suite.
+
+Read [requirements](docs/BUSINESS_REQUIREMENTS.md), [task](docs/TICKET.md),
+[architecture](docs/ARCHITECTURE.md) and [development evidence](docs/DEVELOPMENT_REPORT.md).
+`PILOT-LOCAL-001` is a local reference, not a Linear issue. Private remote setup,
+Linear MCP, PR integration, hosted CI and owner-approved merge remain unverified.
+Local checks do not complete the required live end-to-end pilot.
+
+## Managed instructions
+
+The selected role pack under `.factory/` and `.agents/skills/` is a pinned
+snapshot. See `.factory/manifest.json`; update from the central factory installer
+and do not edit managed prompt files locally. Connection metadata is in
+`.factory/project.json` and does not imply verified external access.
