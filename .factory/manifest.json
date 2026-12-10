@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "factory_version": "1.0.0-pre.1",
+  "roles": [
+    "business-analyst",
+    "tech-lead",
+    "fullstack-developer",
+    "code-reviewer",
+    "qa-engineer"
+  ],
+  "files": {
+    ".factory/prompts/contract.md": "93308dc81e5efc37271e733b48a37cb6bc9442e35996035ec043e98064cc81a1",
+    ".factory/prompts/business-analyst.md": "d0704ac9b708411e6dc2dd4fc165f99d9c8ac2b4091eb5c47bc698fd2182f883",
+    ".agents/skills/factory-business-analyst/SKILL.md": "832f7a5ad6dbdfc207d99b5e3c8cb8088f277f7e8458f199e85a0d2d8c72039d",
+    ".factory/prompts/tech-lead.md": "a9532c9ef1119fc992e0635ea2a86415d65bae9eba87b4ad3ea25dff96db06c5",
+    ".agents/skills/factory-tech-lead/SKILL.md": "3402501a4f949cdd9d0c2ed210e0935ceda850e4eb6833e6ad1749e6cf7b72ad",
+    ".factory/prompts/fullstack-developer.md": "ca57dbf395b6c1e52b88c993e67508675825a8384aea88d89fa129c8d122b3e2",
+    ".agents/skills/factory-fullstack-developer/SKILL.md": "7559016047ccad9d5f430d79ea8a9b2d268e181e7fccdcb83b1ddce5b774c54e",
+    ".factory/prompts/code-reviewer.md": "95d39e1dc843b44c27d3fe05826f35689cf3a6860ec031ce7c75d76713f25378",
+    ".agents/skills/factory-code-reviewer/SKILL.md": "84e5cc507635b1805b5e65ac5b6cd90a630bb19722a1654dff48c4a09ad146ba",
+    ".factory/prompts/qa-engineer.md": "d67321f3aa8faaa2d1e24d3d950bb308aff28fbfc32fbdb77604bf112a9deb94",
+    ".agents/skills/factory-qa-engineer/SKILL.md": "d55ebe9e010746d51c0dc8668f0d571dd3e1700bfbc260d50d0c476a56f22d38",
+    ".factory/registry.json": "f3006f60c167ff712511f0cf52df5b39e7e587fcd65dc4c16590f069cb5a1f1b"
+  }
+}
