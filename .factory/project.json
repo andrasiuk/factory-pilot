@@ -4,7 +4,7 @@
   "repository_url": "https://github.com/andrasiuk/factory-pilot",
   "linear_project_url": null,
   "cloud_environment": null,
-  "status": "public remote and CI settings verified; source publication and live integrations pending",
+  "status": "public source and draft PR published; hosted CI passed; main protection configured; Linear/Cloud integrations and approved merge pending",
   "linear_workspace_url": "https://linear.app/aliaksei-andrasiuk/",
   "factory_local_path": "/home/jojo-betzler/projects/AI Software Factory/ai-software-factory"
 }

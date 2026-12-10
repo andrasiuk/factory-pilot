@@ -41,8 +41,10 @@ wrong-expectation scenario separately; it is not included in the normal suite.
 Read [requirements](docs/BUSINESS_REQUIREMENTS.md), [task](docs/TICKET.md),
 [architecture](docs/ARCHITECTURE.md) and [development evidence](docs/DEVELOPMENT_REPORT.md).
 `PILOT-LOCAL-001` is a local reference, not a Linear issue. The public GitHub
-repository exists and CI is enabled in its settings. Source publication, Linear
-MCP, PR integration, hosted execution and owner-approved merge remain unverified.
+repository has a [draft PR](https://github.com/andrasiuk/factory-pilot/pull/1)
+and a successful [hosted CI run](https://github.com/andrasiuk/factory-pilot/actions/runs/48490502081).
+Main requires a PR, current GitHub Actions validation and resolved conversations.
+Linear MCP/linking, Codex Cloud and owner-approved merge remain unverified.
 Local checks do not complete the required live end-to-end pilot.
 
 ## Managed instructions
