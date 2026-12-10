@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "ticket": "ENG-11",
+  "factory_repository": "https://github.com/andrasiuk/ai-software-factory",
+  "factory_commit": "a5c1627977d8d93841bf65643d44cdb91e83b762",
+  "factory_version": "1.0.0-pre.4",
+  "previous_version": "1.0.0-pre.1",
+  "roles": [
+    "business-analyst",
+    "tech-lead",
+    "fullstack-developer",
+    "code-reviewer",
+    "qa-engineer"
+  ],
+  "previous_pilot_commit": "6c6defd6e21c05dcef4de776f5334ca5a3322437",
+  "manifest": ".factory/manifest.json",
+  "status": "candidate; merge pending owner approval"
+}
