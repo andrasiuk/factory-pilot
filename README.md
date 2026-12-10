@@ -42,7 +42,7 @@ Read [requirements](docs/BUSINESS_REQUIREMENTS.md), [task](docs/TICKET.md),
 [architecture](docs/ARCHITECTURE.md) and [development evidence](docs/DEVELOPMENT_REPORT.md).
 `PILOT-LOCAL-001` identifies the original local rehearsal. Live acceptance is
 tracked in [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2), with the
-linked [draft PR](https://github.com/andrasiuk/factory-pilot/pull/1).
+linked [merged PR](https://github.com/andrasiuk/factory-pilot/pull/1).
 Main requires a PR, current GitHub Actions validation and resolved conversations.
 
 Native GitHub-Linear linking, direct Codex Cloud checks and the manual
@@ -51,8 +51,9 @@ still fails environment discovery after three attempts; this is tracked
 separately in [ENG-5](https://linear.app/aliaksei-andrasiuk/issue/ENG-5).
 The master task permits the tested manual route. This does not claim that
 native launch works or that the original implementation started from Linear.
-Current-head independent review, QA and explicit owner approval remain required
-before merging this pilot. See the central [pilot report](https://github.com/andrasiuk/ai-software-factory/blob/main/docs/PILOT_REPORT.md)
+Pilot PR 1 was merged with explicit owner approval at
+`6c6defd6e21c05dcef4de776f5334ca5a3322437`; ENG-2 is Done.
+New changes require fresh independent review, QA and concrete merge approval. See the central [pilot report](https://github.com/andrasiuk/ai-software-factory/blob/main/docs/PILOT_REPORT.md)
 for recorded evidence; older rehearsal documents preserve their original status.
 
 ## Managed instructions
@@ -66,3 +67,21 @@ and do not edit managed prompt files locally. Connection metadata is in
 ## License
 
 Original project code and documentation are available under the [MIT license](LICENSE).
+
+## Publication protection
+
+Run `python3 scripts/check.py` before handoff; it scans public content before
+running application tests. Enable the tracked Git hooks in each checkout with
+`git config core.hooksPath .githooks`. Hooks inspect staged bytes and outgoing
+history; they do not cover connector publication. Scan connector payloads and
+exact outgoing history before publishing, following the central security policy.
+
+Required CI fails when `FACTORY_CI_ENABLED` is unset or false. For a new
+repository, disable the workflow until zero-cost execution is established.
+Role-pack updates do not migrate project-owned tooling; compare the scanner,
+runner, hooks, workflow and AGENTS policy explicitly during factory upgrades.
+
+## Maintenance candidate
+
+See [ENG-11 protection and role-pack update](docs/MAINTENANCE.md). The five-role
+pack now pins pre.4; merge and professional behavioral acceptance remain pending.

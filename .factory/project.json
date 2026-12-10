@@ -4,7 +4,7 @@
   "repository_url": "https://github.com/andrasiuk/factory-pilot",
   "linear_project_url": "https://linear.app/aliaksei-andrasiuk/project/factory-pilot-fd2722d243b8",
   "cloud_environment": "factory-pilot",
-  "status": "Public draft PR; native GitHub-Linear linking and direct Codex Cloud checks verified. Manual fallback verified; native Linear-Codex launch fails (ENG-5). Pilot merge requires owner approval.",
+  "status": "Pilot PR 1 merged with owner approval at 6c6defd6e21c05dcef4de776f5334ca5a3322437; ENG-2 Done. Manual route accepted; native launch remains blocked under ENG-5. Publication hardening follow-up requires fresh review and QA.",
   "linear_workspace_url": "https://linear.app/aliaksei-andrasiuk/",
   "linear_issue_url": "https://linear.app/aliaksei-andrasiuk/issue/ENG-2"
 }

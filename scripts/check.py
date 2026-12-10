@@ -3,8 +3,20 @@
 from pathlib import Path
 import sys
 import unittest
+from publication_guard import scan
 
 root = Path(__file__).resolve().parents[1]
+if (root / ".git").exists():
+    try:
+        _, findings = scan(root)
+    except (OSError, ValueError, UnicodeError):
+        raise SystemExit('Publication inventory unavailable; validation refused.') from None
+    if findings:
+        for finding in findings:
+            print(finding)
+        raise SystemExit("Publication checks failed")
+else:
+    print('Publication scan NOT RUN (no Git inventory); product tests only.', flush=True)
 sys.path.insert(0, str(root))
 if not (root / "tests").is_dir():
     raise SystemExit("No application tests exist; scaffold is not validated")

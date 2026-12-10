@@ -1,11 +1,11 @@
 {
-  "factory_version": "1.0.0-pre.1",
+  "factory_version": "1.0.0-pre.4",
   "shared_contract": ".factory/prompts/contract.md",
   "roles": [
     {
       "id": "business-analyst",
       "name": "Business Analyst",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "prompt": ".factory/prompts/business-analyst.md",
       "skill": ".agents/skills/factory-business-analyst/SKILL.md",
       "tools": [
@@ -18,7 +18,7 @@
     {
       "id": "tech-lead",
       "name": "Tech Lead",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "prompt": ".factory/prompts/tech-lead.md",
       "skill": ".agents/skills/factory-tech-lead/SKILL.md",
       "tools": [
@@ -31,7 +31,7 @@
     {
       "id": "fullstack-developer",
       "name": "Full-stack Developer",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "prompt": ".factory/prompts/fullstack-developer.md",
       "skill": ".agents/skills/factory-fullstack-developer/SKILL.md",
       "tools": [
@@ -46,7 +46,7 @@
     {
       "id": "code-reviewer",
       "name": "Code Reviewer",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "prompt": ".factory/prompts/code-reviewer.md",
       "skill": ".agents/skills/factory-code-reviewer/SKILL.md",
       "tools": [
@@ -61,7 +61,7 @@
     {
       "id": "qa-engineer",
       "name": "QA Engineer",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "prompt": ".factory/prompts/qa-engineer.md",
       "skill": ".agents/skills/factory-qa-engineer/SKILL.md",
       "tools": [
@@ -73,5 +73,6 @@
       "permission_model": "advisory; host credentials and sandbox enforce actual access",
       "enabled": true
     }
-  ]
+  ],
+  "external_dependencies": []
 }
