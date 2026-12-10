@@ -1,5 +1,9 @@
 # PILOT-LOCAL-001: Convert a task title into an ASCII branch slug
 
+Historical local rehearsal record. Status and integration limitations below
+apply to that stage; see [current verification status](../README.md#verification)
+and [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2) for live acceptance.
+
 Tracking: **local rehearsal only; not a Linear issue**.  
 Role that prepared the ticket: Business Analyst `1.0.0`.  
 State: Analysis complete; awaiting technical readiness check.  

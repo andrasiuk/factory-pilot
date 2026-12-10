@@ -40,17 +40,26 @@ wrong-expectation scenario separately; it is not included in the normal suite.
 
 Read [requirements](docs/BUSINESS_REQUIREMENTS.md), [task](docs/TICKET.md),
 [architecture](docs/ARCHITECTURE.md) and [development evidence](docs/DEVELOPMENT_REPORT.md).
-`PILOT-LOCAL-001` is a local reference, not a Linear issue. The public GitHub
-repository has a [draft PR](https://github.com/andrasiuk/factory-pilot/pull/1)
-and a successful [hosted CI run](https://github.com/andrasiuk/factory-pilot/actions/runs/48490502081).
+`PILOT-LOCAL-001` identifies the original local rehearsal. Live acceptance is
+tracked in [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2), with the
+linked [draft PR](https://github.com/andrasiuk/factory-pilot/pull/1).
 Main requires a PR, current GitHub Actions validation and resolved conversations.
-Linear MCP/linking, Codex Cloud and owner-approved merge remain unverified.
-Local checks do not complete the required live end-to-end pilot.
+
+Native GitHub-Linear linking, direct Codex Cloud checks and the manual
+read/test/write fallback have been verified. Native Linear-Codex task launch
+still fails environment discovery after three attempts; this is tracked
+separately in [ENG-5](https://linear.app/aliaksei-andrasiuk/issue/ENG-5).
+The master task permits the tested manual route. This does not claim that
+native launch works or that the original implementation started from Linear.
+Current-head independent review, QA and explicit owner approval remain required
+before merging this pilot. See the central [pilot report](https://github.com/andrasiuk/ai-software-factory/blob/main/docs/PILOT_REPORT.md)
+for recorded evidence; older rehearsal documents preserve their original status.
 
 ## Managed instructions
 
 The selected role pack under `.factory/` and `.agents/skills/` is a pinned
-snapshot. See `.factory/manifest.json`; update from the central factory installer
+snapshot of provisional baseline instructions, not final professional role
+profiles. See `.factory/manifest.json`; update from the central factory installer
 and do not edit managed prompt files locally. Connection metadata is in
 `.factory/project.json` and does not imply verified external access.
 

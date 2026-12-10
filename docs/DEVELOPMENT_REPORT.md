@@ -1,5 +1,9 @@
 # Development report — PILOT-LOCAL-001
 
+Historical local rehearsal record. Status and integration limitations below
+apply to that stage; see [current verification status](../README.md#verification)
+and [ENG-2](https://linear.app/aliaksei-andrasiuk/issue/ENG-2) for live acceptance.
+
 Status: local implementation prepared; awaiting independent review and QA. Not a Linear issue.
 
 ## Claim
@@ -7,7 +11,7 @@ Status: local implementation prepared; awaiting independent review and QA. Not a
 - Worker: `/root/pilot_developer`.
 - Role: Full-stack Developer, prompt `1.0.0`.
 - Started UTC: `2026-12-10T06:04:35.864382+00:00`.
-- Repository: `/home/jojo-betzler/projects/AI Software Factory/factory-pilot`.
+- Repository: `$PILOT_ROOT`.
 - Branch observed: `feature/PILOT-LOCAL-001-branch-slug`.
 - Base commit observed: `2559d5bd9c2b6b77c61e0d5d0b417eacee38c6b7`.
 - Working tree was clean before claiming. No other implementation claim observed.

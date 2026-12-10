@@ -2,9 +2,9 @@
   "project": "factory-pilot",
   "factory_repository_url": "https://github.com/andrasiuk/ai-software-factory",
   "repository_url": "https://github.com/andrasiuk/factory-pilot",
-  "linear_project_url": null,
-  "cloud_environment": null,
-  "status": "public source and draft PR published; hosted CI passed; main protection configured; Linear/Cloud integrations and approved merge pending",
+  "linear_project_url": "https://linear.app/aliaksei-andrasiuk/project/factory-pilot-fd2722d243b8",
+  "cloud_environment": "factory-pilot",
+  "status": "Public draft PR; native GitHub-Linear linking and direct Codex Cloud checks verified. Manual fallback verified; native Linear-Codex launch fails (ENG-5). Pilot merge requires owner approval.",
   "linear_workspace_url": "https://linear.app/aliaksei-andrasiuk/",
-  "factory_local_path": "/home/jojo-betzler/projects/AI Software Factory/ai-software-factory"
+  "linear_issue_url": "https://linear.app/aliaksei-andrasiuk/issue/ENG-2"
 }
