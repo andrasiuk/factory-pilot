@@ -40,8 +40,9 @@ wrong-expectation scenario separately; it is not included in the normal suite.
 
 Read [requirements](docs/BUSINESS_REQUIREMENTS.md), [task](docs/TICKET.md),
 [architecture](docs/ARCHITECTURE.md) and [development evidence](docs/DEVELOPMENT_REPORT.md).
-`PILOT-LOCAL-001` is a local reference, not a Linear issue. Private remote setup,
-Linear MCP, PR integration, hosted CI and owner-approved merge remain unverified.
+`PILOT-LOCAL-001` is a local reference, not a Linear issue. The public GitHub
+repository exists and CI is enabled in its settings. Source publication, Linear
+MCP, PR integration, hosted execution and owner-approved merge remain unverified.
 Local checks do not complete the required live end-to-end pilot.
 
 ## Managed instructions
@@ -50,3 +51,7 @@ The selected role pack under `.factory/` and `.agents/skills/` is a pinned
 snapshot. See `.factory/manifest.json`; update from the central factory installer
 and do not edit managed prompt files locally. Connection metadata is in
 `.factory/project.json` and does not imply verified external access.
+
+## License
+
+Original project code and documentation are available under the [MIT license](LICENSE).

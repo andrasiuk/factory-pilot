@@ -1,10 +1,10 @@
 {
   "project": "factory-pilot",
-  "factory_repository_url": null,
-  "repository_url": null,
+  "factory_repository_url": "https://github.com/andrasiuk/ai-software-factory",
+  "repository_url": "https://github.com/andrasiuk/factory-pilot",
   "linear_project_url": null,
   "cloud_environment": null,
-  "status": "local rehearsal; remote setup pending",
+  "status": "public remote and CI settings verified; source publication and live integrations pending",
   "linear_workspace_url": "https://linear.app/aliaksei-andrasiuk/",
   "factory_local_path": "/home/jojo-betzler/projects/AI Software Factory/ai-software-factory"
 }
